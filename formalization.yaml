@@ -11,13 +11,9 @@ project:
     M(f) >= M(X^3 - X - 1) (the plastic constant), and the sharp golden-ratio lower bound
     M(f) >= M(X^2 - X - 1) = (1 + sqrt(5))/2 for every non-reciprocal integer polynomial
     (f* != +-f) all of whose coefficients up to deg(f) are odd.
-  authors:
-    - name: "Eonwoo Yoo"
-      github: "yooeonwoo"
+  authors: ["Eonwoo Yoo (yooeonwoo)"]
   license: "Apache-2.0"
-  responsible_maintainers:
-    - name: "Eonwoo Yoo"
-      github: "yooeonwoo"
+  responsible_maintainers: ["Eonwoo Yoo (yooeonwoo)"]
 
 classification:
   arxiv: ["math.NT"]
@@ -70,7 +66,7 @@ status:
     without sorry, native_decide, or custom axioms.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: []
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
 
 automation:
   methods:
